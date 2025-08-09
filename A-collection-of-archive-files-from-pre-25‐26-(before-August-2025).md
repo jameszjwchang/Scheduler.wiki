@@ -1,8 +1,10 @@
-**Main zip file with everything:** [Scheduler-main.zip](https://github.com/user-attachments/files/21696259/Scheduler-main.zip)
+### Main zip file with everything:
+
+[Scheduler-main.zip](https://github.com/user-attachments/files/21696259/Scheduler-main.zip)
 
 ---
 
-### Rest of the files
+### The files
 
 [CHANGELOG.md](https://github.com/user-attachments/files/21696269/CHANGELOG.md)
 
